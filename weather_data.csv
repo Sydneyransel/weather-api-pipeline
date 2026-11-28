@@ -4260,65 +4260,25 @@ zip_code,city,region,date,max_temp_f,min_temp_f,condition,fetched_on
 28601,Hickory,North Carolina,2026-11-25,45.1,38.8,Overcast,2026-11-25
 37201,Nashville,Tennessee,2026-11-25,52.1,43.5,Patchy rain nearby,2026-11-25
 90045,Los Angeles,California,2026-11-26,78.3,54.5,Sunny,2026-11-26
-90045,Los Angeles,California,2026-11-27,80.9,59.8,Partly Cloudy,2026-11-26
-90045,Los Angeles,California,2026-11-28,74.4,62.5,Partly Cloudy,2026-11-26
 10001,New York,New York,2026-11-26,49.9,43.0,Overcast,2026-11-26
-10001,New York,New York,2026-11-27,53.4,45.1,Patchy rain nearby,2026-11-26
-10001,New York,New York,2026-11-28,48.5,43.1,Overcast,2026-11-26
 60601,Chicago,Illinois,2026-11-26,43.5,40.6,Overcast,2026-11-26
-60601,Chicago,Illinois,2026-11-27,46.2,37.3,Light rain,2026-11-26
-60601,Chicago,Illinois,2026-11-28,49.5,36.7,Sunny,2026-11-26
 98101,Seattle,Washington,2026-11-26,54.1,47.1,Patchy rain nearby,2026-11-26
-98101,Seattle,Washington,2026-11-27,48.6,44.6,Light drizzle,2026-11-26
-98101,Seattle,Washington,2026-11-28,48.2,41.9,Mist,2026-11-26
 33101,Miami,Florida,2026-11-26,78.6,67.6,Sunny,2026-11-26
-33101,Miami,Florida,2026-11-27,73.0,63.2,Overcast,2026-11-26
-33101,Miami,Florida,2026-11-28,71.9,62.5,Overcast,2026-11-26
 77001,Houston,Texas,2026-11-26,57.6,43.0,Sunny,2026-11-26
-77001,Houston,Texas,2026-11-27,62.0,44.6,Overcast,2026-11-26
-77001,Houston,Texas,2026-11-28,72.2,50.6,Partly Cloudy,2026-11-26
 85001,Phoenix,Arizona,2026-11-26,75.9,56.3,Sunny,2026-11-26
-85001,Phoenix,Arizona,2026-11-27,75.2,55.6,Sunny,2026-11-26
-85001,Phoenix,Arizona,2026-11-28,74.8,56.2,Cloudy,2026-11-26
 19101,Philadelphia,Pennsylvania,2026-11-26,50.9,46.5,Patchy rain nearby,2026-11-26
-19101,Philadelphia,Pennsylvania,2026-11-27,53.8,45.5,Patchy rain nearby,2026-11-26
-19101,Philadelphia,Pennsylvania,2026-11-28,50.4,42.2,Cloudy,2026-11-26
 78201,San Antonio,Texas,2026-11-26,60.3,41.0,Sunny,2026-11-26
-78201,San Antonio,Texas,2026-11-27,63.6,44.0,Sunny,2026-11-26
-78201,San Antonio,Texas,2026-11-28,70.8,45.8,Sunny,2026-11-26
 75201,Dallas,Texas,2026-11-26,51.9,37.2,Sunny,2026-11-26
-75201,Dallas,Texas,2026-11-27,65.6,40.1,Sunny,2026-11-26
-75201,Dallas,Texas,2026-11-28,69.0,48.3,Sunny,2026-11-26
 95101,San Jose,California,2026-11-26,63.5,49.5,Overcast,2026-11-26
-95101,San Jose,California,2026-11-27,64.7,47.9,Overcast,2026-11-26
-95101,San Jose,California,2026-11-28,67.0,53.0,Overcast,2026-11-26
 78701,Austin,Texas,2026-11-26,57.4,40.4,Sunny,2026-11-26
-78701,Austin,Texas,2026-11-27,65.9,42.4,Sunny,2026-11-26
-78701,Austin,Texas,2026-11-28,70.9,45.9,Sunny,2026-11-26
 32099,Jacksonville,Florida,2026-11-26,61.7,51.7,Patchy rain nearby,2026-11-26
-32099,Jacksonville,Florida,2026-11-27,60.9,45.7,Sunny,2026-11-26
-32099,Jacksonville,Florida,2026-11-28,63.3,47.3,Overcast,2026-11-26
 28201,Charlotte,North Carolina,2026-11-26,52.9,42.2,Light drizzle,2026-11-26
-28201,Charlotte,North Carolina,2026-11-27,46.8,40.5,Cloudy,2026-11-26
-28201,Charlotte,North Carolina,2026-11-28,58.2,39.5,Sunny,2026-11-26
 43085,Columbus,Ohio,2026-11-26,41.6,38.9,Light rain,2026-11-26
-43085,Columbus,Ohio,2026-11-27,40.6,36.6,Light drizzle,2026-11-26
-43085,Columbus,Ohio,2026-11-28,45.5,34.0,Cloudy,2026-11-26
 76101,Fort Worth,Texas,2026-11-26,52.3,35.5,Sunny,2026-11-26
-76101,Fort Worth,Texas,2026-11-27,66.7,39.8,Sunny,2026-11-26
-76101,Fort Worth,Texas,2026-11-28,69.8,47.9,Sunny,2026-11-26
 46201,Indianapolis,Indiana,2026-11-26,41.9,35.4,Light rain,2026-11-26
-46201,Indianapolis,Indiana,2026-11-27,40.3,35.1,Heavy snow,2026-11-26
-46201,Indianapolis,Indiana,2026-11-28,48.4,33.2,Partly Cloudy,2026-11-26
 94102,San Francisco,California,2026-11-26,62.7,51.7,Overcast,2026-11-26
-94102,San Francisco,California,2026-11-27,64.1,52.1,Overcast,2026-11-26
-94102,San Francisco,California,2026-11-28,65.2,54.0,Overcast,2026-11-26
 28601,Hickory,North Carolina,2026-11-26,50.1,40.5,Light drizzle,2026-11-26
-28601,Hickory,North Carolina,2026-11-27,47.2,37.0,Cloudy,2026-11-26
-28601,Hickory,North Carolina,2026-11-28,58.5,38.9,Partly Cloudy,2026-11-26
 37201,Nashville,Tennessee,2026-11-26,46.5,36.1,Light rain,2026-11-26
-37201,Nashville,Tennessee,2026-11-27,43.4,35.8,Overcast,2026-11-26
-37201,Nashville,Tennessee,2026-11-28,56.3,33.8,Overcast,2026-11-26
 90045,Los Angeles,California,2026-11-27,80.8,60.0,Sunny,2026-11-27
 90045,Los Angeles,California,2026-11-28,73.7,62.9,Overcast,2026-11-27
 90045,Los Angeles,California,2026-11-29,72.6,58.4,Partly Cloudy,2026-11-27
@@ -4379,3 +4339,63 @@ zip_code,city,region,date,max_temp_f,min_temp_f,condition,fetched_on
 37201,Nashville,Tennessee,2026-11-27,44.4,35.0,Overcast,2026-11-27
 37201,Nashville,Tennessee,2026-11-28,57.0,34.6,Overcast,2026-11-27
 37201,Nashville,Tennessee,2026-11-29,57.8,43.1,Light rain shower,2026-11-27
+90045,Los Angeles,California,2026-11-28,72.6,62.4,Overcast,2026-11-28
+90045,Los Angeles,California,2026-11-29,72.7,58.7,Partly Cloudy,2026-11-28
+90045,Los Angeles,California,2026-11-30,69.0,62.0,Patchy rain nearby,2026-11-28
+10001,New York,New York,2026-11-28,49.3,42.8,Partly Cloudy,2026-11-28
+10001,New York,New York,2026-11-29,53.3,40.6,Sunny,2026-11-28
+10001,New York,New York,2026-11-30,58.2,41.9,Sunny,2026-11-28
+60601,Chicago,Illinois,2026-11-28,51.7,37.4,Sunny,2026-11-28
+60601,Chicago,Illinois,2026-11-29,45.1,34.8,Light drizzle,2026-11-28
+60601,Chicago,Illinois,2026-11-30,39.7,32.3,Sunny,2026-11-28
+98101,Seattle,Washington,2026-11-28,48.6,42.1,Overcast,2026-11-28
+98101,Seattle,Washington,2026-11-29,45.8,42.3,Overcast,2026-11-28
+98101,Seattle,Washington,2026-11-30,48.7,44.8,Light rain,2026-11-28
+33101,Miami,Florida,2026-11-28,72.7,63.9,Overcast,2026-11-28
+33101,Miami,Florida,2026-11-29,78.4,67.2,Overcast,2026-11-28
+33101,Miami,Florida,2026-11-30,82.0,74.6,Patchy rain nearby,2026-11-28
+77001,Houston,Texas,2026-11-28,73.2,51.8,Sunny,2026-11-28
+77001,Houston,Texas,2026-11-29,67.5,56.2,Partly Cloudy,2026-11-28
+77001,Houston,Texas,2026-11-30,63.1,50.0,Overcast,2026-11-28
+85001,Phoenix,Arizona,2026-11-28,74.4,54.9,Partly Cloudy,2026-11-28
+85001,Phoenix,Arizona,2026-11-29,76.7,57.6,Cloudy,2026-11-28
+85001,Phoenix,Arizona,2026-11-30,74.4,57.1,Sunny,2026-11-28
+19101,Philadelphia,Pennsylvania,2026-11-28,51.7,43.5,Cloudy,2026-11-28
+19101,Philadelphia,Pennsylvania,2026-11-29,53.3,39.6,Sunny,2026-11-28
+19101,Philadelphia,Pennsylvania,2026-11-30,58.5,42.6,Sunny,2026-11-28
+78201,San Antonio,Texas,2026-11-28,70.5,45.0,Sunny,2026-11-28
+78201,San Antonio,Texas,2026-11-29,63.7,49.2,Overcast,2026-11-28
+78201,San Antonio,Texas,2026-11-30,62.4,42.7,Sunny,2026-11-28
+75201,Dallas,Texas,2026-11-28,70.2,48.8,Sunny,2026-11-28
+75201,Dallas,Texas,2026-11-29,62.8,48.9,Sunny,2026-11-28
+75201,Dallas,Texas,2026-11-30,60.9,43.2,Sunny,2026-11-28
+95101,San Jose,California,2026-11-28,64.1,51.4,Overcast,2026-11-28
+95101,San Jose,California,2026-11-29,64.9,52.0,Partly Cloudy,2026-11-28
+95101,San Jose,California,2026-11-30,62.9,54.4,Patchy rain nearby,2026-11-28
+78701,Austin,Texas,2026-11-28,71.2,45.3,Sunny,2026-11-28
+78701,Austin,Texas,2026-11-29,62.9,50.1,Sunny,2026-11-28
+78701,Austin,Texas,2026-11-30,63.1,43.8,Sunny,2026-11-28
+32099,Jacksonville,Florida,2026-11-28,63.4,47.9,Overcast,2026-11-28
+32099,Jacksonville,Florida,2026-11-29,68.4,55.3,Overcast,2026-11-28
+32099,Jacksonville,Florida,2026-11-30,67.9,59.6,Overcast,2026-11-28
+28201,Charlotte,North Carolina,2026-11-28,59.4,40.8,Sunny,2026-11-28
+28201,Charlotte,North Carolina,2026-11-29,59.5,43.6,Overcast,2026-11-28
+28201,Charlotte,North Carolina,2026-11-30,57.3,45.4,Overcast,2026-11-28
+43085,Columbus,Ohio,2026-11-28,46.9,34.1,Partly Cloudy,2026-11-28
+43085,Columbus,Ohio,2026-11-29,51.2,37.7,Light rain,2026-11-28
+43085,Columbus,Ohio,2026-11-30,48.7,33.9,Patchy rain nearby,2026-11-28
+76101,Fort Worth,Texas,2026-11-28,71.0,48.7,Sunny,2026-11-28
+76101,Fort Worth,Texas,2026-11-29,62.6,47.2,Sunny,2026-11-28
+76101,Fort Worth,Texas,2026-11-30,61.1,42.3,Sunny,2026-11-28
+46201,Indianapolis,Indiana,2026-11-28,50.4,34.4,Partly Cloudy,2026-11-28
+46201,Indianapolis,Indiana,2026-11-29,48.1,39.9,Light rain,2026-11-28
+46201,Indianapolis,Indiana,2026-11-30,42.4,33.0,Partly Cloudy,2026-11-28
+94102,San Francisco,California,2026-11-28,63.1,52.7,Overcast,2026-11-28
+94102,San Francisco,California,2026-11-29,64.1,57.3,Light rain shower,2026-11-28
+94102,San Francisco,California,2026-11-30,60.5,55.7,Patchy rain nearby,2026-11-28
+28601,Hickory,North Carolina,2026-11-28,59.9,42.0,Sunny,2026-11-28
+28601,Hickory,North Carolina,2026-11-29,58.1,40.3,Cloudy,2026-11-28
+28601,Hickory,North Carolina,2026-11-30,54.8,41.6,Cloudy,2026-11-28
+37201,Nashville,Tennessee,2026-11-28,58.8,36.1,Sunny,2026-11-28
+37201,Nashville,Tennessee,2026-11-29,59.1,46.3,Patchy rain nearby,2026-11-28
+37201,Nashville,Tennessee,2026-11-30,49.1,37.7,Sunny,2026-11-28
